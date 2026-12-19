@@ -15,7 +15,7 @@ function require_login() {
 
 function require_admin() {
     require_login();
-    if (($_SESSION['role'] ?? '') !== 'admin') {
+    if (($_SESSION['role'] ?? '') !== 'Admin') {
         http_response_code(403);
         json_response(false, 'You do not have permission to access this resource.');
     }
