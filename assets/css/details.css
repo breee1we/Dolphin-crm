@@ -1,0 +1,95 @@
+/* details.css - Contact details page (P5) */
+
+.contact-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.contact-header h1 {
+    margin: 0 0 4px;
+}
+
+.contact-meta {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.contact-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 32px;
+    margin-bottom: 16px;
+}
+
+.details-grid label {
+    display: block;
+    font-size: 0.8rem;
+    color: #777;
+    margin-bottom: 2px;
+}
+
+.details-grid p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.note-item {
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+}
+
+.note-item:last-child {
+    border-bottom: none;
+}
+
+.note-item p {
+    margin: 6px 0;
+    white-space: pre-wrap;
+}
+
+.note-item small {
+    color: #888;
+    font-size: 0.8rem;
+}
+
+.note-form {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.note-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.note-form label {
+    font-weight: 600;
+}
+
+.muted {
+    color: #888;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
